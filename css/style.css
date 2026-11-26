@@ -1,0 +1,37 @@
+@import url('https://fonts.googleapis.com/css2?family=Outfit:wght@100..900&display=swap');
+
+*{
+    margin: 0;
+    padding: 0;
+    text-decoration: none;
+    box-sizing: border-box;
+    border: 0;
+    font-family: Outfit;
+}
+
+:root{
+    --vinho: #762F32;
+    --ouro-envelhecido: #B89A67;
+    --pergaminho: #E9DFC9;
+    --marfim: #F7F2
+}
+
+header{
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    flex-direction: row;
+    height: 100px;
+}
+
+header img{
+    height: 90px;
+}
+
+nav{
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: center;
+    gap: 20px;
+}
