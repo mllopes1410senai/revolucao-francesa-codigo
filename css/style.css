@@ -13,15 +13,21 @@
     --vinho: #762F32;
     --ouro-envelhecido: #B89A67;
     --pergaminho: #E9DFC9;
-    --marfim: #F7F2
+    --marfim: #F7F2E8;
+    --cinza: #979595;
+    --fundo-pagina: #F7F2F2;
 }
+
+/* HEADER */
 
 header{
     display: flex;
-    justify-content: space-around;
+    justify-content: space-between;
     align-items: center;
     flex-direction: row;
     height: 100px;
+    background-color: var(--pergaminho);
+    padding: 50px;
 }
 
 header img{
@@ -34,4 +40,51 @@ nav{
     align-items: center;
     justify-content: center;
     gap: 20px;
+}
+
+nav a{
+    color: var(--vinho);
+}
+
+h1{
+    color: var(--vinho);
+}
+
+.titulo{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: row;
+    gap: 15px;
+}
+
+.cadastro{
+    background-color: var(--vinho);
+    color: var(--marfim);
+    align-items: center;
+    justify-content: center;
+    align-items: center;
+    padding: 12px;
+    border-radius: 10px;
+}
+
+.entrar{
+    background-color: var(--pergaminho);
+    color: var(--vinho);
+    align-items: center;
+    justify-content: center;
+    align-items: center;
+    padding: 12px;
+    border-radius: 10px;
+    border: 2px solid var(--vinho);
+}
+
+/* BANNER */
+
+.banner{
+    height: 600px;
+    background-image: url(../img/banner_desktop_E9DFC9.png);
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
 }
