@@ -12,24 +12,152 @@
 		<div class="titulo">
 			<img src="img/logo-sem-texto-fundo.png" alt="Logo">
 			<h1>L'underground</h1>
+
+			<img src="img/menu_vinho.svg" alt="menu" id="btn_menu" class="menu">
 		</div>
 
-		<nav>
-			<a href="#">Sobre</a>
+		<nav id="menu">
+			<a href="#caracteristicas">Sobre</a>
 			<p>|</p>
-			<a href="#">Comunidades</a>
-			<p>|</p>
-			<a href="#">Feedbacks</a>
-			
+			<a href="#comunidades">Comunidades</a>
+						
 			<a href="#" class="entrar">Entrar</a>
-			<a href="#" class="cadastro">Criar conta</a>
+			<a href="#criar" class="cadastro">Criar conta</a>
 		</nav>
 	</header>
 	<main>
+		<!-- Banner -->
 		<section class="banner">
+			<h2>L'underground</h2>
+			<p>Um fórum para discutir os ideais da revolução e dar voz à literatura do submundo</p>
+
+			<button>Cadastrar</button>
+		</section>
+
+		<!-- Só abre se a senha estiver correta -->
+		<section class="secreta" style="display: none;">
 
 		</section>
+
+		<!-- Características -->
+		<section class="caracteristicas" id="caracteristicas">
+			<div class="quadro">
+				<img src="img/chat_bubbles.svg" alt="Conversa">
+				<h3>Debates Relevantes</h3>
+				<p>Participe de discussões sobre filosofia, literatura e os ideais do nosso tempo</p>
+			</div>
+
+			<div class="quadro">
+				<img src="img/community.svg" alt="Comunidades">
+				<h3>Comunidades Filosóficas</h3>
+				<p>Crie ou entre em comunidades e sindicatos de ideias</p>
+			</div>
+
+			<div class="quadro">
+				<img src="img/book_open.svg" alt="Livro aberto">
+				<h3>Literatura do submundo</h3>
+				<p>Descubra e compartilhe obras que desafiam o pensamento</p>
+			</div>
+
+			<div class="quadro">
+				<img src="img/globe.svg" alt="GLOBO">
+				<h3>Um espaço livre</h3>
+				<p>Aberto a todos que buscam conhecimento e liberdade</p>
+			</div>
+		</section>
+
+		<!-- Comunidades -->
+		<section class="comunidades" id="comunidades">
+			<div class="titulos">
+				<h3>Comunidades em destaque</h3>
+				<h4>Encontro seu grupo intelectual ou inicie um novo ciclo</h4>
+			</div>
+
+			<div class="linha">
+				<div class="comunidade">
+					<img src="img/card_filosofia.png" alt="foto" class="foto">
+					<h5>Filosofia do Noso Século</h5>
+
+					<div class="participantes">
+						<img src="img/community.svg" alt="Comunidades" class="icone">
+						<p>500 membros</p>
+					</div>
+
+					<button class="grupo">Entrar no grupo</button>
+				</div>
+
+				<div class="comunidade">
+					<img src="img/card_revolucao.png" alt="foto" class="foto">
+					<h5>Revolução e Ideias</h5>
+
+					<div class="participantes">
+						<img src="img/community.svg" alt="Comunidades" class="icone">
+						<p>500 membros</p>
+					</div>
+
+					<button class="grupo">Entrar no grupo</button>
+				</div>
+
+				<div class="comunidade">
+					<img src="img/card_literatura.png" alt="foto" class="foto">
+					<h5>Literatura Proibida</h5>
+
+					<div class="participantes">
+						<img src="img/community.svg" alt="Comunidades" class="icone">
+						<p>500 membros</p>
+					</div>
+
+					<button class="grupo">Entrar no grupo</button>
+				</div>
+
+				<div class="comunidade">
+					<img src="img/card_debates.png" alt="foto" class="foto">
+					<h5>Debates Contemporâneos</h5>
+
+					<div class="participantes">
+						<img src="img/community.svg" alt="Comunidades" class="icone">
+						<p>500 membros</p>
+					</div>
+
+					<button class="grupo">Entrar no grupo</button>
+				</div>
+			</div>
+		</section>
+
+		<section class="criar" id="criar">
+			<img src="img/arquitetura_rodape.png" alt="museu" class="museu">
+			<h3>"Compartilhe Ideias. Faça parte da história."</h3>
+
+			<p>|</p>
+
+			<div class="direita">
+				<h5>No L'underground o pensamento é livre e as ideias cruzam fronteiras</h5>
+				<button id="btn_cadastro">Criar minha conta</button>
+			</div>
+		</section>	
+		
+		<!-- Escondida -->
+		<section class="form-cadastro" id="form">
+			<h3>Cadastre-se</h3>
+
+			<label>Nome</label>
+			<input type="text">
+
+			<label>Telefone</label>
+			<input type="text">
+
+			<label>Corrente filosófica</label>
+			<input type="text">
+
+			<label>Senha</label>
+			<input type="password">
+
+			<button class="cadastro">Cadastrar</button>
+		</section>
 	</main>
+	<footer>
+		<img src="img/logo-sem-fundo.png" alt="logo com título">
+	</footer>
 
 	<script src="js/script.js"></script>
 </body>
